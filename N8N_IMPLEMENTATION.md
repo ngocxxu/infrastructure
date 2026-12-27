@@ -24,7 +24,7 @@ All n8n components have been successfully created and integrated into your GitOp
 
 ## 🔧 Configuration Details
 
-**Namespace**: `external` (alongside omniroute)
+**Namespace**: `external`
 
 **Database**: PostgreSQL from `shared` namespace
 
@@ -151,5 +151,4 @@ clusters/mmo-vps/apps/external/
 
 - n8n will automatically prune execution history older than 7 days (168 hours)
 - Diagnostics and personalization are disabled for production
-- The chart follows your existing omniroute pattern for consistency
 - All secrets are managed through Doppler, not hardcoded

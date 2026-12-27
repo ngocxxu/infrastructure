@@ -15,12 +15,6 @@ kind: Kustomization
 resources:
   - image-policies.yaml
   - image-update-automation.yaml
-  - omniroute.yaml
-
-  # new-api and cliproxyapi were both tried here as lighter alternatives to
-  # omniroute (see git log for clusters/mmo-vps/apps/external/new-api.yaml
-  # and cliproxyapi.yaml) and both removed again — omniroute stays as the
-  # one gateway running in this namespace.
 
   # --- n8n: re-enabled ---
   # Note: previous uninstall ran `helm uninstall`, which dropped the 1Gi
